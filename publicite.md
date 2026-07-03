@@ -37,7 +37,7 @@ Ne laissez pas vos automatismes décider pour vous. Rejoignez-nous pour cette jo
 ## 💡 Conseils pour le Visuel et le Ciblage
 
 ### Visuel recommandé :
-*   **L'image :** Une photo du formateur en situation professionnelle (rassure sur l'expertise) ou une image évocatrice de sérénité et de contrôle mental (une personne calme dans un environnement moderne).
+*   **L'image :** J'ai généré une base visuelle épurée et professionnelle nommée `ad_hypnose.png`. Vous pouvez l'utiliser telle quelle ou vous en inspirer pour un montage avec une photo de vous.
 *   **Texte sur l'image :** "Auto-hypnose Thérapeutique - 5 Septembre - Ans (Max 10 places)".
 
 ### Ciblage suggéré :
